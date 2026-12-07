@@ -4,36 +4,104 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Programmes</title>
-        <link rel="stylesheet" type="text/css" media="screen" href="../Style.css" />
+        <link rel="stylesheet" type="text/css" media="screen" href="../Style/bootstrap.css" />
+        <script type="text/javascript" src="../Script/bootstrap.js"></script>
         <link rel="shortcut icon" href="../Images/Logo.png" type="image/x-icon">
     </head>
     <body>
-        <div class="page">
-            <div class="titre"><img src="../Images/banner-log.webp"alt="Bannière" width="990" height="300"></div>
-            <div class="colonnes">
-                <div class="menu">
-                    <div class="menu-titre">Sommaire</div>
-                    <p><a href="../index.html">Acceuil</a></p>
-                    <p><a href="Diagrammes.html">Diagrammes</a></p>
-                    <p><a href="Avancement.html">Avancement</a></p>
-                    <p><a href="Cartes.html">Cartes</a></p>
-                    <p>Programmes</p>
-                    <p><a href="Tests.html">Tests</a></p>
-                    <p><a href="Tutoriel IHM.html">Tutoriel Appli</a></p>
-                </div>
-                <div class="contenu">
-                    <p><b>Programme alimentation</b></p>
-                    <img src="../Images/Programmes/Programme alimentation.png" alt="Programme alimentation" width="318.5" height="428">
-                    <p><b>Programme compost setup</b></p>
-                    <img src="../Images/Programmes/Programme compost setup.png" alt="Programme compost setup" width="266.5" height="230.5">
-                    <p><b>Programme compost loop</b></p>
-                    <img src="../Images/Programmes/Programme compost loop.png" alt="Programme compost loop" width="260.5" height="186.5">
-                    <p><b>Programme cultures</b></p>
-                    <img src="../Images/Programmes/Programme cultures Partie 1.png" alt="Programme cultures Partie 1" width="429" height="419.5">
-                    <img src="../Images/Programmes/Programme cultures Partie 2.png" alt="Programme cultures Partie 2" width="326" height="423.5">
-                    <img src="../Images/Programmes/Programme cultures Partie 3.png" alt="Programme cultures Partie 3" width="428.5" height="334">
+        <nav class="navbar navbar-expand-lg bg-log">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Projet LOG</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Diagrammes.html">Diagrammes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Gantt/Projet_LOG.html" target="_blank">Gantt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Technologies.html">Technologies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Cartes.html">Cartes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Programmes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tests.html">Tests</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tutoriel IHM.html">Tutoriel Appli</a>
+                        </li>
+                    </ul>
                 </div>
             </div>
+        </nav>
+        <div class="jumbotron jumbotron-fluid">
+            <div class="container">
+                <h1 class="display-4">Programmes</h1>
+                <p class="lead">Ici sont présentés les différents programmes du projet.</p>
+            </div>
+        </div>
+        <h3>Carte alimentation</h3>
+        <img src="../Images/Programmes/Programme_alimentation.png" alt="Programme alimentation" width="318.5" height="428">
+        <h3>Carte compost</h3>
+        <div id="carouselExampleDark1" class="carousel carousel-dark slide" data-bs-ride="carousel1">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark1" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../Images/Programmes/Programme_compost_setup.png" class="d-block w-100" alt="Programme compost setup" title="Setup">
+                </div>
+                <div class="carousel-item">
+                    <img src="../Images/Programmes/Programme_compost_loop.png" class="d-block w-100" alt="Programme compost loop" title="Loop">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark1" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark1" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <h3>Carte cultures</h3>
+        <div id="carouselExampleDark2" class="carousel carousel-dark slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark2" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark2" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark2" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../Images/Programmes/Programme_cultures_Partie_1.png" class="d-block w-100" alt="Programme cultures Partie 1" title="Partie 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="../Images/Programmes/Programme_cultures_Partie_2.png" class="d-block w-100" alt="Programme cultures Partie 2" title="Partie 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="../Images/Programmes/Programme_cultures_Partie_3.png" class="d-block w-100" alt="Programme cultures Partie 3" title="Partie 3">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark2" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark2" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
     </body>
 </html>

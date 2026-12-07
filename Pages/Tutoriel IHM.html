@@ -4,30 +4,51 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>IHM</title>
-        <link rel="stylesheet" type="text/css" media="screen" href="../Style.css" />
+        <link rel="stylesheet" type="text/css" media="screen" href="../Style/bootstrap.css" />
         <link rel="shortcut icon" href="../Images/Logo.png" type="image/x-icon">
     </head>
     <body>
-        <div class="page">
-            <div class="titre"><img src="../Images/banner-log.webp"alt="Bannière" width="990" height="300"></div>
-            <div class="colonnes">
-               <div class="menu">
-                    <div class="menu-titre">Sommaire</div>
-                    <p><a href="../index.html">Accueil</a></p>
-                    <p><a href="Diagrammes.html">Diagrammes</a></p>
-                    <p><a href="Avancement.html">Avancement</a></p>
-                    <p><a href="Cartes.html">Cartes</a></p>
-                    <p><a href="Programmes.html">Programmes</a></p>
-                    <p><a href="Tests.html">Tests</a></p>
-                    <p>Tutoriel Appli</p>
+        <nav class="navbar navbar-expand-lg bg-log">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Projet LOG</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Diagrammes.html">Diagrammes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Gantt/Projet_LOG.html" target="_blank">Gantt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Technologies.html">Technologies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Cartes.html">Cartes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Programmes.html">Programmes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tests.html">Tests</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Tutoriel Appli</a>
+                        </li>
+                    </ul>
                 </div>
-                <div class="menu-titre">Comment utiliser l'application</div>
-                <p>D'abord il faudra vous associer avec l'appareil bluetooth en utilisant le code PIN (1234).</p>
-                <img src="../Images/Tutoriel/tutoriel-1.webp" alt="Connexion bluetooth" width="400" height="400">
-                <p></p>Ensuite il faudra choisir l'écran en fonction des données voulues.<br />
-                Après il faudra vous connecter avec l'appareil et appuyer sur le bouton.<br />
-                <strong>Attention à chaque fois que vous changez d'écran il faudra vous reconnecter à l'appareil!</strong></p>
             </div>
-        </div>
+        </nav>
+        <h1>Comment utiliser l'application</h1>
+        <p>D'abord il faudra vous associer avec l'appareil bluetooth en utilisant le code PIN (1234).</p>
+        <img src="../Images/Tutoriel/tutoriel-1.webp" alt="Connexion bluetooth" width="400" height="400">
+        <p>Ensuite il faudra choisir l'écran en fonction des données voulues.<br />
+        Après il faudra vous connecter avec l'appareil et appuyer sur le bouton.<br />
+        <strong>Attention à chaque fois que vous changez d'écran, il faudra vous reconnecter à l'appareil!</strong></p>
     </body>
 </html>

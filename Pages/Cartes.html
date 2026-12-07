@@ -5,32 +5,78 @@
         <meta name="description" content="Photo des différentes cartes du projet.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Cartes</title>
-        <link rel="stylesheet" type="text/css" media="screen" href="../Style.css" />
+        <link rel="stylesheet" type="text/css" media="screen" href="../Style/bootstrap.css" />
+        <script type="text/javascript" src="../Script/bootstrap.js"></script>
         <link rel="shortcut icon" href="../Images/Logo.png" type="image/x-icon">
     </head>
     <body>
-        <div class="page">
-            <div class="titre"><img src="../Images/banner-log.webp"alt="Bannière" width="990" height="300"></div>
-            <div class="colonnes">
-                <div class="menu">
-                    <div class="menu-titre">Sommaire</div>
-                    <p><a href="../index.html">Acceuil</a></p>
-                    <p><a href="Diagrammes.html">Diagrammes</a></p>
-                    <p><a href="Avancement.html">Avancement</a></p>
-                    <p>Cartes</p>
-                    <p><a href="Programmes.html">Programmes</a></p>
-                    <p><a href="Tests.html">Tests</a></p>
-                    <p><a href="Tutoriel IHM.html">Tutoriel Appli</a></p>
-                </div>
-                <div class="contenu">
-                    <p><B>Carte étudiant 1</B></p>
-                    <img src="../Images/carte-étudiant-1.webp" alt="Photo de la carte soudée de l'étudiant 1" width="400" height="400">
-                    <p><B>Carte étudiant 2</B></p>
-                    <img src="../Images/carte-étudiant-2.webp" alt="Photo de la carte soudée de l'étudiant 2" width="400" height="400">
-                    <p><B>Carte étudiant 3</B></p>
-                    <img src="../Images/carte-étudiant-3.webp" alt="Photo de la carte soudée de l'étudiant 3" width="400" height="400">
+        <nav class="navbar navbar-expand-lg bg-log">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Projet LOG</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Diagrammes.html">Diagrammes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Gantt/Projet_LOG.html" target="_blank">Gantt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Technologies.html">Technologies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Cartes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Programmes.html">Programmes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tests.html">Tests</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tutoriel IHM.html">Tutoriel Appli</a>
+                        </li>
+                    </ul>
                 </div>
             </div>
+        </nav>
+        <div class="jumbotron jumbotron-fluid">
+            <div class="container">
+                <h1 class="display-4">Cartes</h1>
+                <p class="lead">Voici les différentes cartes du projet.</p>
+            </div>
+        </div>
+        <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="../Images/Circuits/carte-étudiant-1.webp" class="d-block w-100" alt="Photo de la carte soudée de l'étudiant 1" title="Carte gestion du compost">
+                </div>
+                <div class="carousel-item">
+                    <img src="../Images/Circuits/carte-étudiant-2.webp" class="d-block w-100" alt="Photo de la carte soudée de l'étudiant 2" title="Carte gestion des cultures">
+                </div>
+                <div class="carousel-item">
+                    <img src="../Images/Circuits/carte-étudiant-3.webp" class="d-block w-100" alt="Photo de la carte soudée de l'étudiant 3" title="Carte alimentation">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
     </body>
 </html>
